@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>শাহবাগি Spotted</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+<h2>শাহবাগি Spotted</h2>
+<p>by Anti Misandry Movement</p>
+</header>
+
+<div id="map"></div>
+
+<div class="box">
+
+<input id="name" placeholder="লোকেশনের নাম">
+
+<select id="type">
+<option value="spot">Spot</option>
+<option value="alert">Alert</option>
+<option value="food">Food</option>
+</select>
+
+<button onclick="addLocation()">লোকেশন যোগ করুন</button>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
